@@ -1,0 +1,278 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+
+	};
+	objectVersion = 56;
+	objects = {
+		06271BAF49532C879AA3C58B = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "text.plist.xml";
+			path = "Info.plist";
+			sourceTree = "<group>";
+		};
+		0A3E27B8CA818264D75C8D81 = {
+			isa = "PBXGroup";
+			children = (
+				"A8792157CB4F27FB949C035F",
+			);
+			name = "Products";
+			sourceTree = "<group>";
+		};
+		1489B4FBF23632B2D99E4638 = {
+			isa = "PBXBuildFile";
+			fileRef = "C93F5EE3643BA613909E283D";
+		};
+		19F479106CE8C3BA8C106518 = {
+			isa = "PBXGroup";
+			children = (
+				"FC233BDA2344D97687F5A251",
+				"0A3E27B8CA818264D75C8D81",
+			);
+			sourceTree = "<group>";
+		};
+		20548860EEA3E0E8DE95BCA4 = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (
+				"3C7CBB84DE18D94F30FB16C4",
+				"2063F61D9CF90BBDE4BBF11B",
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		2063F61D9CF90BBDE4BBF11B = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				CODE_SIGN_STYLE = "Automatic";
+				CURRENT_PROJECT_VERSION = "1";
+				GENERATE_INFOPLIST_FILE = "NO";
+				INFOPLIST_FILE = "App/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				MARKETING_VERSION = "1.0";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.axiomworkflow.shifttally";
+				PRODUCT_NAME = "Shift Tally";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = "NO";
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = "1";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = "wholemodule";
+			};
+			name = "Release";
+		};
+		244210E48437B6556980A702 = {
+			isa = "PBXProject";
+			attributes = {
+				LastUpgradeCheck = "1500";
+			};
+			buildConfigurationList = "CD7C985718C27B30B80E0BF9";
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "en";
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				"en",
+				"Base",
+			);
+			mainGroup = "19F479106CE8C3BA8C106518";
+			packageReferences = (
+				"4C62EC40DF63DF0873D128AE",
+			);
+			productRefGroup = "0A3E27B8CA818264D75C8D81";
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				"34A04005BCAF206EEC990BD9",
+			);
+		};
+		34A04005BCAF206EEC990BD9 = {
+			isa = "PBXNativeTarget";
+			buildConfigurationList = "20548860EEA3E0E8DE95BCA4";
+			buildPhases = (
+				"D626F04DF571B9BB2451CBFE",
+				"951DDECB505D289B8BC956E6",
+				"5C2473E515024614E403B8B9",
+			);
+			buildRules = ();
+			dependencies = ();
+			name = "ShiftTally";
+			packageProductDependencies = (
+				"F5AE27228AC34400DE4A3768",
+			);
+			productName = "Shift Tally";
+			productReference = "A8792157CB4F27FB949C035F";
+			productType = "com.apple.product-type.application";
+		};
+		3C7CBB84DE18D94F30FB16C4 = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				CODE_SIGN_STYLE = "Automatic";
+				CURRENT_PROJECT_VERSION = "1";
+				GENERATE_INFOPLIST_FILE = "NO";
+				INFOPLIST_FILE = "App/Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				MARKETING_VERSION = "1.0";
+				PRODUCT_BUNDLE_IDENTIFIER = "com.axiomworkflow.shifttally";
+				PRODUCT_NAME = "Shift Tally";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = "NO";
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = "1";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = "Debug";
+		};
+		4C62EC40DF63DF0873D128AE = {
+			isa = "XCLocalSwiftPackageReference";
+			relativePath = ".";
+		};
+		5C2473E515024614E403B8B9 = {
+			isa = "PBXResourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		62C85A1C2619496976647006 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "MissedClockOutReminder.swift";
+			sourceTree = "<group>";
+		};
+		6B6C41E95714E9F14A5CB8CA = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "WorkplaceReminders.swift";
+			sourceTree = "<group>";
+		};
+		6C328FD49BBF781726973A63 = {
+			isa = "PBXBuildFile";
+			fileRef = "EA9E75EAE063F5BCDD2BE0AC";
+		};
+		6DE99842E802A180402C044D = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "ShiftEditor.swift";
+			sourceTree = "<group>";
+		};
+		74201C4322622635F0083C0F = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				CLANG_ENABLE_MODULES = "YES";
+				SDKROOT = "iphoneos";
+				SWIFT_VERSION = "5.0";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				SWIFT_COMPILATION_MODE = "wholemodule";
+			};
+			name = "Release";
+		};
+		923125CDB42D144842129905 = {
+			isa = "PBXBuildFile";
+			fileRef = "6B6C41E95714E9F14A5CB8CA";
+		};
+		951DDECB505D289B8BC956E6 = {
+			isa = "PBXFrameworksBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				"FB839ECA3F3526248F31E8F8",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A8792157CB4F27FB949C035F = {
+			isa = "PBXFileReference";
+			explicitFileType = "wrapper.application";
+			includeInIndex = 0;
+			path = "Shift Tally.app";
+			sourceTree = "BUILT_PRODUCTS_DIR";
+		};
+		C93F5EE3643BA613909E283D = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "ShiftTallyView.swift";
+			sourceTree = "<group>";
+		};
+		CD7C985718C27B30B80E0BF9 = {
+			isa = "XCConfigurationList";
+			buildConfigurations = (
+				"EC5EDADA146B7778556B78CB",
+				"74201C4322622635F0083C0F",
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		D1913EBFC9C827D88FC31F71 = {
+			isa = "PBXBuildFile";
+			fileRef = "62C85A1C2619496976647006";
+		};
+		D626F04DF571B9BB2451CBFE = {
+			isa = "PBXSourcesBuildPhase";
+			buildActionMask = 2147483647;
+			files = (
+				"D1913EBFC9C827D88FC31F71",
+				"FA49E630EE5435B329978214",
+				"D841C98C1E3FD42DABE493BC",
+				"6C328FD49BBF781726973A63",
+				"1489B4FBF23632B2D99E4638",
+				"923125CDB42D144842129905",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D841C98C1E3FD42DABE493BC = {
+			isa = "PBXBuildFile";
+			fileRef = "6DE99842E802A180402C044D";
+		};
+		EA9E75EAE063F5BCDD2BE0AC = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "ShiftTallyApp.swift";
+			sourceTree = "<group>";
+		};
+		EC5EDADA146B7778556B78CB = {
+			isa = "XCBuildConfiguration";
+			buildSettings = {
+				CLANG_ENABLE_MODULES = "YES";
+				SDKROOT = "iphoneos";
+				SWIFT_VERSION = "5.0";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = "Debug";
+		};
+		F24C69B4896F7543FD799125 = {
+			isa = "PBXFileReference";
+			lastKnownFileType = "sourcecode.swift";
+			path = "ReleaseSettingsView.swift";
+			sourceTree = "<group>";
+		};
+		F5AE27228AC34400DE4A3768 = {
+			isa = "XCSwiftPackageProductDependency";
+			package = "4C62EC40DF63DF0873D128AE";
+			productName = "ShiftTallyCore";
+		};
+		FA49E630EE5435B329978214 = {
+			isa = "PBXBuildFile";
+			fileRef = "F24C69B4896F7543FD799125";
+		};
+		FB839ECA3F3526248F31E8F8 = {
+			isa = "PBXBuildFile";
+			productRef = "F5AE27228AC34400DE4A3768";
+		};
+		FC233BDA2344D97687F5A251 = {
+			isa = "PBXGroup";
+			children = (
+				"62C85A1C2619496976647006",
+				"F24C69B4896F7543FD799125",
+				"6DE99842E802A180402C044D",
+				"EA9E75EAE063F5BCDD2BE0AC",
+				"C93F5EE3643BA613909E283D",
+				"6B6C41E95714E9F14A5CB8CA",
+				"06271BAF49532C879AA3C58B",
+			);
+			path = "App";
+			sourceTree = "<group>";
+		};
+	};
+	rootObject = "244210E48437B6556980A702";
+}
